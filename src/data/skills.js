@@ -10,7 +10,7 @@ import SmartToyIcon from '@mui/icons-material/SmartToy';
 import {
   FaDatabase,
   FaUsers,
-  FaLightbulb,
+  // FaLightbulb,
   FaRocket,
   FaDocker,
   FaAws,
@@ -26,9 +26,9 @@ import {
 import {
   SiTypescript,
   SiNextdotjs,
-  SiDjango,
+  // SiDjango,
   SiFastapi,
-  SiNestjs,
+  // SiNestjs,
   SiPostgresql,
   SiMongodb,
   SiRedis,
