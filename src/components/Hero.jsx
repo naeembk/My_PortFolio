@@ -159,7 +159,7 @@ const Hero = () => {
               >
                 <Button
                   variant="contained"
-                  href="/Naeem_CV_Updated.pdf"
+                  href="/N_CV (2).pdf"
                   target="_blank"
                   download
                   size="medium"
